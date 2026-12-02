@@ -2,12 +2,12 @@
   "id": "network_packets",
   "weight": 20,
   "supportedversions": [
-    202600344621
+    2026003
   ],
   "javaplugin": "net.nerdypuzzle.packets.Launcher",
   "info": {
     "name": "Network Packets",
-    "version": "1.4",
+    "version": "1.4.1",
     "description": "Allows for better communication between the server and the client",
     "author": "NerdyPuzzle"
   }
